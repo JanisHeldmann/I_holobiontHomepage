@@ -90,7 +90,7 @@
     background-image: url('images/hero_mirror_barn.jpg');
     background-size: cover;
     background-position: center 38%;
-    filter: brightness(0.55) saturate(0.9);
+    filter: none;
     transform: scale(1.03);
     animation: slowzoom 20s ease-in-out infinite alternate;
   }
@@ -103,7 +103,7 @@
   .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(8,10,6,1) 0%, rgba(8,10,6,0.45) 48%, rgba(8,10,6,0.12) 100%);
+    background: none;
   }
 
   #microbiome-canvas {
@@ -222,6 +222,15 @@
   .hero-meta span {
     color: var(--sage);
     margin: 0 0.5rem;
+  }
+
+  /* Legibility over the bright hero photo (no dark overlay) */
+  .hero-eyebrow, .hero-sub, .hero-meta {
+    color: var(--warm-white);
+    text-shadow: 0 1px 3px rgba(0,0,0,0.85), 0 0 18px rgba(0,0,0,0.6);
+  }
+  .hero h1 {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.75), 0 0 8px rgba(0,0,0,0.5);
   }
 
   .scroll-hint {
