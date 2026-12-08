@@ -73,22 +73,17 @@
 
   /* ── HERO ── */
   .hero {
-    --hero-photo-h: 85vh;
     position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
+    padding-top: 70px; /* clears the fixed nav so the photo starts below it */
     text-align: center;
-    padding: 0 2rem 6rem;
     overflow: hidden;
   }
 
-  /* Photo fills the top of the hero; the title sits beneath it */
+  /* Whole photo, uncropped: the box has the photo's own 2576:1718 ratio */
   .hero-photo {
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: var(--hero-photo-h);
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2576 / 1718;
     overflow: hidden;
   }
 
@@ -96,16 +91,8 @@
     position: absolute;
     inset: 0;
     background-image: url('images/hero_mirror_barn.jpg');
-    background-size: cover;
-    background-position: center 60%;
-    filter: none;
-    transform: scale(1.03);
-    animation: slowzoom 20s ease-in-out infinite alternate;
-  }
-
-  @keyframes slowzoom {
-    from { transform: scale(1.03); }
-    to { transform: scale(1.08) translateX(-1%); }
+    background-size: 100% 100%;
+    background-position: center;
   }
 
   #microbiome-canvas {
@@ -123,11 +110,16 @@
     opacity: 1;
   }
 
+  /* Title sits over the lower part of the photo, below the figures' waists */
   .hero-content {
-    position: relative;
+    position: absolute;
     z-index: 2;
-    margin-top: calc(var(--hero-photo-h) + 3rem);
+    left: 50%;
+    bottom: 1rem;
+    transform: translateX(-50%);
+    width: 100%;
     max-width: 860px;
+    padding: 0 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -181,7 +173,7 @@
   }
 
   .hero h1 {
-    font-size: clamp(3.5rem, 8vw, 7.5rem);
+    font-size: clamp(3.5rem, 6.4vw, 6.25rem);
     font-family: 'Special Elite', 'Courier New', monospace;
     font-weight: 400;
     line-height: 0.95;
@@ -225,6 +217,15 @@
   .hero-meta span {
     color: var(--sage);
     margin: 0 0.5rem;
+  }
+
+  /* Legibility over the photo (no dark overlay) */
+  .hero-eyebrow, .hero-sub, .hero-meta {
+    color: var(--warm-white);
+    text-shadow: 0 1px 3px rgba(0,0,0,0.85), 0 0 14px rgba(0,0,0,0.55);
+  }
+  .hero h1 {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.75), 0 0 8px rgba(0,0,0,0.5);
   }
 
   .scroll-hint {
@@ -742,6 +743,9 @@
 
   /* ── MOBILE ── */
   @media (max-width: 768px) {
+    .hero-content { position: relative; left: auto; bottom: auto; transform: none; margin: 2rem auto 0; padding-bottom: 4rem; }
+    .hero-eyebrow, .hero-sub, .hero-meta { text-shadow: none; }
+    .hero h1 { text-shadow: none; font-size: 10.5vw; }
     nav { padding: 1rem 1.5rem; }
     nav ul { display: none; }
     .container { padding: 0 1.5rem; }
