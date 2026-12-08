@@ -9,12 +9,12 @@
 <style>
   :root {
     --black: #0a0a0a;
-    --off-white: #f0ece4;
-    --warm-white: #f7f4ee;
-    --teal: #4a9e9a;
-    --teal-dim: #2e6663;
-    --mauve: #7a4a5e;
-    --dust: #c5b9a8;
+    --off-white: #e9e8e0;
+    --warm-white: #eef0e8;
+    --sage: #8a9a76;
+    --sage-dim: #4e5c3f;
+    --mist: #aab3a0;
+    --dust: #c9cdc0;
     --text: #1a1a1a;
   }
 
@@ -49,7 +49,7 @@
     font-family: 'DM Mono', monospace;
     font-size: 0.78rem;
     letter-spacing: 0.2em;
-    color: var(--teal);
+    color: var(--sage);
     text-transform: uppercase;
   }
 
@@ -87,10 +87,10 @@
   .hero-bg {
     position: absolute;
     inset: 0;
-    background-image: url('images/hero_background.jpg');
+    background-image: url('images/hero_mirror_barn.jpg');
     background-size: cover;
-    background-position: center 30%;
-    filter: brightness(0.35);
+    background-position: center 38%;
+    filter: brightness(0.55) saturate(0.9);
     transform: scale(1.03);
     animation: slowzoom 20s ease-in-out infinite alternate;
   }
@@ -103,7 +103,7 @@
   .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(10,10,10,1) 0%, rgba(10,10,10,0.3) 50%, rgba(10,10,10,0.1) 100%);
+    background: linear-gradient(to top, rgba(8,10,7,1) 0%, rgba(8,10,7,0.45) 48%, rgba(8,10,7,0.12) 100%);
   }
 
   #microbiome-canvas {
@@ -135,7 +135,7 @@
     font-size: 0.72rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--teal);
+    color: var(--sage);
     margin-bottom: 1.5rem;
     opacity: 0;
     animation: fadeup 1s 0.3s forwards;
@@ -149,7 +149,7 @@
 
   .typewriter-text {
     display: inline;
-    border-right: 3px solid var(--teal);
+    border-right: 3px solid var(--sage);
     white-space: nowrap;
     overflow: hidden;
     animation: typeCursor 0.75s step-end infinite;
@@ -161,7 +161,7 @@
   }
 
   @keyframes typeCursor {
-    0%, 100% { border-right-color: var(--teal); }
+    0%, 100% { border-right-color: var(--sage); }
     50% { border-right-color: transparent; }
   }
 
@@ -169,7 +169,7 @@
   .tw-h2 {
     display: inline;
     font-family: 'Special Elite', 'Courier New', monospace;
-    border-right: 2px solid var(--teal);
+    border-right: 2px solid var(--sage);
     white-space: nowrap;
     overflow: hidden;
   }
@@ -199,7 +199,7 @@
     font-size: 0.72rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--teal);
+    color: var(--sage);
     max-width: 540px;
     margin-bottom: 2.5rem;
     font-style: normal;
@@ -220,7 +220,7 @@
   }
 
   .hero-meta span {
-    color: var(--teal);
+    color: var(--sage);
     margin: 0 0.5rem;
   }
 
@@ -277,7 +277,7 @@
     font-size: 0.65rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--teal);
+    color: var(--sage);
     margin-bottom: 2.5rem;
   }
 
@@ -296,7 +296,7 @@
   }
 
   p {
-    color: rgba(240,236,228,0.8);
+    color: rgba(233,232,224,0.8);
     margin-bottom: 1.2rem;
   }
 
@@ -343,7 +343,7 @@
   .about-full p {
     font-size: 1.2rem;
     line-height: 1.8;
-    color: rgba(240,236,228,0.85);
+    color: rgba(233,232,224,0.85);
   }
 
   /* ── OUTCOMES ── */
@@ -409,7 +409,7 @@
     position: absolute;
     top: 0; left: 0; right: 0;
     height: 2px;
-    background: var(--teal);
+    background: var(--sage);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.4s ease;
@@ -427,7 +427,7 @@
     font-family: 'DM Mono', monospace;
     font-size: 0.65rem;
     letter-spacing: 0.2em;
-    color: var(--teal);
+    color: var(--sage);
     margin-bottom: 1.5rem;
   }
 
@@ -505,7 +505,7 @@
     position: absolute;
     left: 0; top: 12px; bottom: 0;
     width: 1px;
-    background: rgba(74,158,154,0.3);
+    background: rgba(138,154,118,0.3);
   }
 
   .timeline-item {
@@ -523,7 +523,7 @@
     left: -4px; top: 12px;
     width: 9px; height: 9px;
     border-radius: 50%;
-    background: var(--teal);
+    background: var(--sage);
     border: 2px solid var(--black);
   }
 
@@ -531,7 +531,7 @@
     font-family: 'DM Mono', monospace;
     font-size: 0.72rem;
     letter-spacing: 0.15em;
-    color: var(--teal);
+    color: var(--sage);
     text-transform: uppercase;
     padding-top: 0.2rem;
     text-align: right;
@@ -545,7 +545,7 @@
 
   .timeline-content p {
     font-size: 0.95rem;
-    color: rgba(240,236,228,0.6);
+    color: rgba(233,232,224,0.6);
   }
 
   /* ── TEAM ── */
@@ -573,7 +573,7 @@
     height: 140px;
     border-radius: 50%;
     overflow: hidden;
-    border: 2px solid rgba(74,158,154,0.3);
+    border: 2px solid rgba(138,154,118,0.3);
     flex-shrink: 0;
   }
 
@@ -594,7 +594,7 @@
     font-family: 'DM Mono', monospace;
     font-size: 0.68rem;
     letter-spacing: 0.15em;
-    color: var(--teal);
+    color: var(--sage);
     text-transform: uppercase;
     margin-bottom: 1rem;
   }
@@ -624,7 +624,7 @@
   }
 
   .partner-item:hover {
-    border-color: rgba(74,158,154,0.4);
+    border-color: rgba(138,154,118,0.4);
   }
 
   .partner-item h4 {
@@ -635,7 +635,7 @@
 
   .partner-item p {
     font-size: 0.88rem;
-    color: rgba(240,236,228,0.5);
+    color: rgba(233,232,224,0.5);
     margin: 0;
   }
 
@@ -675,11 +675,11 @@
     font-family: 'DM Mono', monospace;
     font-size: 0.8rem;
     letter-spacing: 0.1em;
-    color: rgba(240,236,228,0.6);
+    color: rgba(233,232,224,0.6);
   }
 
   .contact-detail a {
-    color: var(--teal);
+    color: var(--sage);
     text-decoration: none;
   }
 
@@ -722,7 +722,7 @@
     font-size: clamp(1.4rem, 2.5vw, 2rem);
     font-style: italic;
     line-height: 1.5;
-    color: rgba(240,236,228,0.85);
+    color: rgba(233,232,224,0.85);
     padding: 0 4rem;
   }
 
@@ -733,7 +733,7 @@
     font-size: 0.68rem;
     letter-spacing: 0.15em;
     font-style: normal;
-    color: var(--teal);
+    color: var(--sage);
     text-transform: uppercase;
   }
 
@@ -931,7 +931,7 @@
         </div>
       </div>
     </div>
-    <p style="margin-top: 3rem; max-width: 680px; font-style: italic; color: rgba(240,236,228,0.6); font-size: 1rem;">Since 2019 Janis and Nella have developed a collaborative practice that merges dance, sound, and scientific engagement — producing participatory and interdisciplinary performances that challenge cultural assumptions and open imaginative spaces of ecological reflection.</p>
+    <p style="margin-top: 3rem; max-width: 680px; font-style: italic; color: rgba(233,232,224,0.6); font-size: 1rem;">Since 2019 Janis and Nella have developed a collaborative practice that merges dance, sound, and scientific engagement — producing participatory and interdisciplinary performances that challenge cultural assumptions and open imaginative spaces of ecological reflection.</p>
   </div>
 </section>
 
@@ -977,7 +977,7 @@
           <div class="contact-detail"><a href="https://nellaturkki.com/" target="_blank" rel="noopener">nellaturkki.com</a></div>
 
         </div>
-        <p style="margin-top: 2rem; font-size: 0.9rem; color: rgba(240,236,228,0.4);">
+        <p style="margin-top: 2rem; font-size: 0.9rem; color: rgba(233,232,224,0.4);">
           The performance is in English and available for touring. We welcome invitations from international university seminars, theatres, and alternative venues.
         </p>
       </div>
@@ -995,7 +995,7 @@
 function typewrite(el, text, speed, onDone) {
   let i = 0;
   el.textContent = '';
-  el.style.borderRightColor = 'var(--teal)';
+  el.style.borderRightColor = 'var(--sage)';
   const tick = setInterval(() => {
     // Handle the italic "?" in hero: after comma space
     el.textContent = text.slice(0, i + 1);
@@ -1028,7 +1028,7 @@ function typewriteHero(el, text, speed) {
   // text = "I, Holobiont?"
   // After done, swap to styled version
   el.textContent = '';
-  el.style.borderRightColor = 'var(--teal)';
+  el.style.borderRightColor = 'var(--sage)';
   let i = 0;
   const tick = setInterval(() => {
     el.textContent = text.slice(0, i + 1);
@@ -1065,7 +1065,7 @@ const h2Observer = new IntersectionObserver((entries) => {
 twH2s.forEach(el => {
   el.textContent = '';
   el.style.display = 'inline';
-  el.style.borderRightColor = 'var(--teal)';
+  el.style.borderRightColor = 'var(--sage)';
   h2Observer.observe(el);
 });
 </script>
@@ -1086,13 +1086,13 @@ twH2s.forEach(el => {
   // Fade in after a moment
   setTimeout(() => canvas.classList.add('visible'), 800);
 
-  // Colour palette: teal, mauve, warm white — all semi-transparent
+  // Colour palette: sage, mist, warm white — all semi-transparent
   const PALETTES = [
-    'rgba(74,158,154,',   // teal
-    'rgba(122,74,94,',    // mauve
-    'rgba(197,185,168,',  // dust
-    'rgba(46,102,99,',    // teal-dim
-    'rgba(240,236,228,',  // off-white
+    'rgba(138,154,118,',   // sage
+    'rgba(170,179,160,',    // mist
+    'rgba(201,205,192,',  // dust
+    'rgba(78,92,63,',    // sage-dim
+    'rgba(233,232,224,',  // off-white
   ];
 
   // ── Cell types ──────────────────────────────────────────
@@ -1267,7 +1267,7 @@ twH2s.forEach(el => {
           const mx = (microbes[i].x + microbes[j].x) / 2 + (Math.random() - 0.5) * 20;
           const my = (microbes[i].y + microbes[j].y) / 2 + (Math.random() - 0.5) * 20;
           ctx.quadraticCurveTo(mx, my, microbes[j].x, microbes[j].y);
-          ctx.strokeStyle = `rgba(74,158,154,${a})`;
+          ctx.strokeStyle = `rgba(138,154,118,${a})`;
           ctx.lineWidth = 0.5;
           ctx.stroke();
         }
